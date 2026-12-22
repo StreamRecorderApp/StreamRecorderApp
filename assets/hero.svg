@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">StreamRecorder — Never miss the start.</title>
+  <desc id="heroDesc">Open-source desktop tools for live-stream recording and publishing. StreamRecorder records public live streams and keeps them in a library; StreamUploader publishes the finished files.</desc>
+  <defs>
+    <clipPath id="heroClip"><rect width="1200" height="370" rx="28"/></clipPath>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111725"/>
+      <stop offset="0.58" stop-color="#0c1018"/>
+      <stop offset="1" stop-color="#141a27"/>
+    </linearGradient>
+    <radialGradient id="glowRed" gradientUnits="userSpaceOnUse" cx="1080" cy="-20" r="540">
+      <stop offset="0" stop-color="#ff5a69" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#ff5a69" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" gradientUnits="userSpaceOnUse" cx="40" cy="410" r="580">
+      <stop offset="0" stop-color="#7b9bff" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#7b9bff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="heroGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="iconShadow" x="-35%" y="-35%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <linearGradient id="iconBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#28344c"/>
+      <stop offset="1" stop-color="#161d2a"/>
+    </linearGradient>
+    <g id="sr-icon">
+      <rect x="0" y="0" width="116" height="116" rx="27" fill="url(#iconBg)" stroke="#5a6884" stroke-width="3"/>
+      <circle cx="58" cy="58" r="41" fill="none" stroke="#eaf0f9" stroke-width="10"/>
+      <circle cx="58" cy="58" r="29" fill="#ee3d3d"/>
+      <circle cx="46.5" cy="46" r="7.5" fill="#ffb0b0" opacity="0.88"/>
+    </g>
+  </defs>
+  <g clip-path="url(#heroClip)">
+    <rect width="1200" height="370" fill="url(#heroBg)"/>
+    <rect width="1200" height="370" fill="url(#glowRed)"/>
+    <rect width="1200" height="370" fill="url(#glowBlue)"/>
+    <rect width="1200" height="370" fill="url(#heroGrid)" opacity="0.62"/>
+    <rect x="1.5" y="1.5" width="1197" height="367" rx="27" fill="none" stroke="#2a3242" stroke-width="3"/>
+    <g filter="url(#iconShadow)">
+      <use href="#sr-icon" transform="translate(78,127)"/>
+    </g>
+    <circle cx="243" cy="103" r="10" fill="#ff5a69" opacity="0.16"/>
+    <circle cx="243" cy="103" r="4.5" fill="#ff5a69"/>
+    <text x="260" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.1" fill="#aab4c5">OPEN SOURCE · WINDOWS · MACOS · LINUX</text>
+    <text x="236" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-2.1" fill="#f4f7fb">Never miss the start<tspan fill="#b8c7ff">.</tspan></text>
+    <text x="236" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" fill="#b7c0cf">I build local-first desktop tools for live-stream creators and archivists.</text>
+    <text x="236" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" fill="#b7c0cf"><tspan font-weight="700" fill="#e6edf3">StreamRecorder</tspan> watches, records and keeps every public session;</text>
+    <text x="236" y="274" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" fill="#b7c0cf"><tspan font-weight="700" fill="#e6edf3">StreamUploader</tspan> takes the finished files from there.</text>
+    <g>
+      <rect x="236" y="301" width="204" height="38" rx="19" fill="#7b9bff" fill-opacity="0.10" stroke="#4e67b8" stroke-width="1.5"/>
+      <text x="338" y="325" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#c4d1ff">Open source · GPL-3.0</text>
+      <rect x="452" y="301" width="238" height="38" rx="19" fill="#0d1117" fill-opacity="0.55" stroke="#30394b" stroke-width="1.5"/>
+      <text x="571" y="325" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#cbd5e4">Windows · macOS · Linux</text>
+      <rect x="702" y="301" width="238" height="38" rx="19" fill="#0d1117" fill-opacity="0.55" stroke="#30394b" stroke-width="1.5"/>
+      <text x="821" y="325" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#cbd5e4">Python · Tauri · Svelte</text>
+    </g>
+  </g>
+</svg>

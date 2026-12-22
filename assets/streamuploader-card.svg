@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-labelledby="upTitle upDesc">
+  <title id="upTitle">StreamUploader — companion app</title>
+  <desc id="upDesc">Watches StreamRecorder's output folder and publishes finished recordings to multiple platforms, with queues, retries, metadata templates and isolated browser profiles.</desc>
+  <defs>
+    <clipPath id="upClip"><rect width="1200" height="168" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#upClip)">
+    <rect width="1200" height="168" fill="#161b22"/>
+    <g transform="translate(40,52)">
+      <rect width="64" height="64" rx="15" fill="#1f2630" stroke="#ff6a76" stroke-width="4"/>
+      <path d="M32 14 L49 34 H39 V51 H25 V34 H15 Z" fill="#ff6a76"/>
+      <path d="M20 45 V52 A5 5 0 0 0 25 57 H39 A5 5 0 0 0 44 52 V45" fill="none" stroke="#ff6a76" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <text x="126" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#e6edf3">StreamUploader</text>
+    <rect x="342" y="45" width="112" height="26" rx="13" fill="#7b9bff" fill-opacity="0.10" stroke="#4e67b8" stroke-width="1.5"/>
+    <text x="398" y="62.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#c4d1ff">COMPANION</text>
+    <text x="126" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9da7b6">Watches StreamRecorder's output folder and publishes finished recordings to multiple</text>
+    <text x="126" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9da7b6">platforms, with queues, retries, metadata templates and isolated browser profiles.</text>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#b8c3d4">
+      <rect x="884" y="69" width="72" height="30" rx="8" fill="#0f141c" stroke="#30394b" stroke-width="1.5"/>
+      <text x="920" y="88.5" text-anchor="middle">Record</text>
+      <text x="970" y="88.5" text-anchor="middle" fill="#667085" font-weight="400">→</text>
+      <rect x="984" y="69" width="72" height="30" rx="8" fill="#0f141c" stroke="#30394b" stroke-width="1.5"/>
+      <text x="1020" y="88.5" text-anchor="middle">Upload</text>
+      <text x="1070" y="88.5" text-anchor="middle" fill="#667085" font-weight="400">→</text>
+      <rect x="1084" y="69" width="66" height="30" rx="8" fill="#0f141c" stroke="#30394b" stroke-width="1.5"/>
+      <text x="1117" y="88.5" text-anchor="middle">Done</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="166" rx="21" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>
